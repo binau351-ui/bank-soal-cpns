@@ -1,7 +1,7 @@
 {
   "id": "paket_1",
-  "judul": "Tryout SKD CPNS 2026 - Paket 1",
-  "durasi_menit": 100,
+  "judul": "Tryout TWK CPNS 2026 - Paket 1",
+  "durasi_menit": 45,
   "soal": [
     {
       "nomor": 1,
@@ -19,32 +19,689 @@
     },
     {
       "nomor": 2,
-      "kategori": "TIU",
-      "pertanyaan": "Jika semua ASN wajib menjunjung tinggi integritas, dan sebagian pegawai di instansi X adalah ASN, maka simpulan yang paling tepat adalah...",
+      "kategori": "TWK",
+      "pertanyaan": "Pancasila sebagai ideologi terbuka memiliki tiga dimensi utama. Dimensi yang mencerminkan bahwa nilai-nilai dasar Pancasila bersumber dari budaya dan pengalaman sejarah bangsa Indonesia sendiri disebut dimensi...",
       "opsi": [
-        "Semua pegawai di instansi X adalah ASN",
-        "Sebagian pegawai di instansi X tidak memiliki integritas",
-        "Sebagian pegawai di instansi X wajib menjunjung tinggi integritas",
-        "Semua yang menjunjung integritas adalah pegawai instansi X",
-        "Tidak dapat ditarik simpulan"
+        "Normatif",
+        "Realitas",
+        "Idealisme",
+        "Fleksibilitas",
+        "Praksis"
       ],
-      "kunci_index": 2,
-      "pembahasan": "Premis umum: Semua ASN -> wajib berintegritas. Premis khusus: Sebagian pegawai instansi X -> ASN. Simpulan sah: Sebagian pegawai instansi X wajib menjunjung tinggi integritas."
+      "kunci_index": 1,
+      "pembahasan": "Dimensi realitas berarti nilai-nilai dasar Pancasila hidup, berakar, dan bersumber dari kenyataan budaya serta sejarah bangsa Indonesia sendiri."
     },
     {
       "nomor": 3,
-      "kategori": "TKP",
-      "pertanyaan": "Saat sedang melayani antrean masyarakat di loket pelayanan, sistem komputer tiba-tiba mengalami gangguan jaringan sehingga proses terhambat dan warga mulai mengeluh. Sikap Anda adalah...",
+      "kategori": "TWK",
+      "pertanyaan": "Undang-Undang, Peraturan Pemerintah, dan Peraturan Presiden yang dibuat untuk menjabarkan nilai-nilai dasar Pancasila dalam kehidupan ketatanegaraan merupakan wujud dari nilai...",
       "opsi": [
-        "Menutup loket sementara dan meminta warga pulang hingga besok",
-        "Tetap diam di kursi menunggu tim IT datang memperbaiki jaringan",
-        "Menjelaskan situasi dengan sopan, meminta maaf atas ketidaknyamanan, dan mencatat data warga secara manual agar segera diproses saat sistem pulih",
-        "Meminta warga untuk tidak marah karena gangguan berasal dari pusat",
-        "Mengalihkan seluruh antrean ke rekan kerja di loket sebelah"
+        "Nilai dasar",
+        "Nilai praksis",
+        "Nilai instrumental",
+        "Nilai filosofis",
+        "Nilai historis"
       ],
-      "bobot": [1, 2, 5, 3, 4],
-      "pembahasan": "Aspek Pelayanan Publik menuntut respons cepat, komunikasi empatik, serta solusi alternatif agar hak layanan masyarakat tetap terpenuhi meski terjadi kendala teknis."
+      "kunci_index": 2,
+      "pembahasan": "Nilai instrumental adalah penjabaran lebih lanjut dari nilai-nilai dasar Pancasila ke dalam bentuk norma hukum dan peraturan perundang-undangan."
+    },
+    {
+      "nomor": 4,
+      "kategori": "TWK",
+      "pertanyaan": "Seorang ASN menolak pemberian parsel hari raya dari rekanan proyek meskipun pemberian tersebut dianggap sebagai tradisi ucapan terima kasih. Sikap ASN tersebut mencerminkan pengamalan Pancasila khususnya sila ke-...",
+      "opsi": [
+        "Pertama",
+        "Kedua",
+        "Ketiga",
+        "Keempat",
+        "Kelima"
+      ],
+      "kunci_index": 4,
+      "pembahasan": "Menolak gratifikasi dan menjaga keadilan tanpa merugikan kepentingan umum merupakan wujud sila ke-5 Pancasila (Keadilan Sosial bagi Seluruh Rakyat Indonesia), khususnya butir menjauhi perbuatan yang merugikan kepentingan umum."
+    },
+    {
+      "nomor": 5,
+      "kategori": "TWK",
+      "pertanyaan": "Rumusan dasar negara yang disampaikan oleh Ir. Soekarno pada sidang BPUPKI tanggal 1 Juni 1945 menempatkan prinsip 'Internasionalisme atau Peri Kemanusiaan' pada urutan ke-...",
+      "opsi": [
+        "Pertama",
+        "Kedua",
+        "Ketiga",
+        "Keempat",
+        "Kelima"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Urutan usulan Ir. Soekarno pada 1 Juni 1945: (1) Kebangsaan Indonesia, (2) Internasionalisme atau Peri Kemanusiaan, (3) Mufakat atau Demokrasi, (4) Kesejahteraan Sosial, dan (5) Ketuhanan yang Berkebudayaan."
+    },
+    {
+      "nomor": 6,
+      "kategori": "TWK",
+      "pertanyaan": "Perubahan rumusan sila pertama dalam Piagam Jakarta menjadi 'Ketuhanan Yang Maha Esa' pada tanggal 18 Agustus 1945 dilatarbelakangi oleh semangat...",
+      "opsi": [
+        "Menyesuaikan dengan tuntutan negara-negara Sekutu",
+        "Menjaga persatuan dan keutuhan bangsa Indonesia yang majemuk",
+        "Menghapus peran agama dalam kehidupan bernegara",
+        "Mempercepat pengakuan kedaulatan dari PBB",
+        "Mengakomodasi sistem pemerintahan parlementer"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Para pendiri bangsa menyepakati perubahan tujuh kata pada sila pertama demi menjaga keutuhan dan persatuan seluruh wilayah Indonesia yang beragam agama dan keyakinan."
+    },
+    {
+      "nomor": 7,
+      "kategori": "TWK",
+      "pertanyaan": "Menghormati hak milik orang lain serta tidak menggunakan hak milik untuk hal-hal yang bersifat pemborosan dan gaya hidup mewah merupakan butir pengamalan Pancasila sila ke-...",
+      "opsi": [
+        "Pertama",
+        "Kedua",
+        "Ketiga",
+        "Keempat",
+        "Kelima"
+      ],
+      "kunci_index": 4,
+      "pembahasan": "Butir pengamalan sila ke-5 Pancasila mencakup tidak bergaya hidup mewah, tidak bersikap boros, dan menghormati hak milik orang lain."
+    },
+    {
+      "nomor": 8,
+      "kategori": "TWK",
+      "pertanyaan": "Kedudukan Pancasila sebagai sumber dari segala sumber hukum negara di Indonesia ditegaskan secara eksplisit dalam...",
+      "opsi": [
+        "Pasal 1 Ayat (3) UUD NRI Tahun 1945",
+        "Pasal 2 Undang-Undang Nomor 12 Tahun 2011",
+        "Ketetapan MPR Nomor I/MPR/2003",
+        "Dekrit Presiden 5 Juli 1959",
+        "Pasal 29 Ayat (1) UUD NRI Tahun 1945"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Pasal 2 UU Nomor 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan menyatakan bahwa Pancasila merupakan sumber segala sumber hukum negara."
+    },
+    {
+      "nomor": 9,
+      "kategori": "TWK",
+      "pertanyaan": "Panitia Sembilan berhasil merumuskan rancangan mukadimah hukum dasar yang dikenal sebagai Piagam Jakarta pada tanggal...",
+      "opsi": [
+        "29 Mei 1945",
+        "1 Juni 1945",
+        "22 Juni 1945",
+        "17 Agustus 1945",
+        "18 Agustus 1945"
+      ],
+      "kunci_index": 2,
+      "pembahasan": "Piagam Jakarta (Jakarta Charter) ditandatangani oleh Panitia Sembilan pada tanggal 22 Juni 1945."
+    },
+    {
+      "nomor": 10,
+      "kategori": "TWK",
+      "pertanyaan": "Dalam kehidupan bermasyarakat, tidak memaksakan suatu agama dan kepercayaan terhadap Tuhan Yang Maha Esa kepada orang lain merupakan wujud nyata dari sila pertama Pancasila yang bermakna...",
+      "opsi": [
+        "Kebebasan mutlak tanpa aturan hukum",
+        "Toleransi dan penghormatan atas kebebasan beragama",
+        "Penyeragaman tata cara ibadah di ruang publik",
+        "Pemisahan total antara nilai moral dan negara",
+        "Pembatasan pendirian rumah ibadah di daerah tertentu"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Sila pertama menjamin kebebasan setiap warga negara untuk memeluk agama dan beribadat menurut keyakinannya serta mengembangkan sikap saling menghormati antarumat beragama."
+    },
+    {
+      "nomor": 11,
+      "kategori": "TWK",
+      "pertanyaan": "Mengembangkan sikap tenggang rasa dan tepa selira serta berani membela kebenaran dan keadilan termasuk butir pengamalan Pancasila sila ke-...",
+      "opsi": [
+        "Pertama",
+        "Kedua",
+        "Ketiga",
+        "Keempat",
+        "Kelima"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Sila ke-2 (Kemanusiaan yang Adil dan Beradab) memuat butir tenggang rasa, tepa selira, menjunjung tinggi nilai kemanusiaan, dan berani membela kebenaran dan keadilan."
+    },
+    {
+      "nomor": 12,
+      "kategori": "TWK",
+      "pertanyaan": "Sanggup dan rela berkorban untuk kepentingan bangsa dan negara apabila diperlukan merupakan salah satu butir pengamalan sila ke-...",
+      "opsi": [
+        "Pertama",
+        "Kedua",
+        "Ketiga",
+        "Keempat",
+        "Kelima"
+      ],
+      "kunci_index": 2,
+      "pembahasan": "Rela berkorban demi kepentingan bangsa dan negara serta cinta tanah air merupakan butir utama sila ke-3 Pancasila (Persatuan Indonesia)."
+    },
+    {
+      "nomor": 13,
+      "kategori": "TWK",
+      "pertanyaan": "Pokok pikiran pertama dalam Pembukaan UUD NRI Tahun 1945 menyatakan bahwa negara melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia dengan berdasar atas...",
+      "opsi": [
+        "Keadilan sosial",
+        "Kedaulatan rakyat",
+        "Persatuan",
+        "Ketuhanan Yang Maha Esa",
+        "Kemanusiaan yang adil dan beradab"
+      ],
+      "kunci_index": 2,
+      "pembahasan": "Pokok pikiran pertama Pembukaan UUD NRI Tahun 1945 adalah negara persatuan, yang merupakan penjabaran dari sila ke-3 Pancasila."
+    },
+    {
+      "nomor": 14,
+      "kategori": "TWK",
+      "pertanyaan": "Pembukaan UUD NRI Tahun 1945 tidak dapat diubah oleh lembaga negara mana pun termasuk MPR karena...",
+      "opsi": [
+        "Memuat pasal-pasal tentang hak asasi manusia",
+        "Memuat dasar negara Pancasila dan tujuan berdirinya negara Indonesia",
+        "Merupakan bagian terpanjang dari konstitusi",
+        "Disusun langsung oleh pemerintah pendudukan Jepang",
+        "Hanya berlaku selama masa transisi kemerdekaan"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Pembukaan UUD 1945 memuat staatsidee (Pancasila) dan cita-cita proklamasi kemerdekaan; mengubah Pembukaan berarti membubarkan negara proklamasi 17 Agustus 1945."
+    },
+    {
+      "nomor": 15,
+      "kategori": "TWK",
+      "pertanyaan": "Berdasarkan Pasal 1 Ayat (2) UUD NRI Tahun 1945 setelah amandemen, kedaulatan berada di tangan rakyat dan dilaksanakan menurut...",
+      "opsi": [
+        "Majelis Permusyawaratan Rakyat",
+        "Undang-Undang Dasar",
+        "Ketetapan Presiden",
+        "Dewan Perwakilan Rakyat",
+        "Putusan Mahkamah Konstitusi"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Pasal 1 Ayat (2) UUD NRI Tahun 1945 hasil amandemen berbunyi: 'Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar.'"
+    },
+    {
+      "nomor": 16,
+      "kategori": "TWK",
+      "pertanyaan": "Lembaga negara yang berwenang memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh UUD 1945 adalah...",
+      "opsi": [
+        "Mahkamah Agung",
+        "Komisi Yudisial",
+        "Mahkamah Konstitusi",
+        "Majelis Permusyawaratan Rakyat",
+        "Dewan Perwakilan Daerah"
+      ],
+      "kunci_index": 2,
+      "pembahasan": "Sesuai Pasal 24C Ayat (1) UUD NRI Tahun 1945, Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh UUD."
+    },
+    {
+      "nomor": 17,
+      "kategori": "TWK",
+      "pertanyaan": "Dalam hal ikhwal kegentingan yang memaksa, Presiden berhak menetapkan Peraturan Pemerintah sebagai Pengganti Undang-Undang (Perppu). Ketentuan mengenai Perppu diatur dalam UUD NRI Tahun 1945 Pasal...",
+      "opsi": [
+        "Pasal 20 Ayat (1)",
+        "Pasal 21",
+        "Pasal 22 Ayat (1)",
+        "Pasal 23 Ayat (1)",
+        "Pasal 24 Ayat (1)"
+      ],
+      "kunci_index": 2,
+      "pembahasan": "Pasal 22 Ayat (1) UUD NRI Tahun 1945 menyatakan bahwa dalam hal ihwal kegentingan yang memaksa, Presiden berhak menetapkan peraturan pemerintah sebagai pengganti undang-undang."
+    },
+    {
+      "nomor": 18,
+      "kategori": "TWK",
+      "pertanyaan": "Hak asasi manusia yang tidak dapat dikurangi dalam keadaan apa pun (non-derogable rights) sebagaimana tercantum dalam Pasal 28I Ayat (1) UUD NRI Tahun 1945 meliputi hak-hak berikut, kecuali...",
+      "opsi": [
+        "Hak untuk hidup",
+        "Hak untuk tidak disiksa",
+        "Hak kemerdekaan pikiran dan hati nurani",
+        "Hak untuk memperoleh pekerjaan dan penghidupan yang layak",
+        "Hak untuk tidak diperbudak"
+      ],
+      "kunci_index": 3,
+      "pembahasan": "Pasal 28I Ayat (1) menyebutkan hak hidup, tidak disiksa, kemerdekaan pikiran dan hati nurani, beragama, tidak diperbudak, diakui sebagai pribadi di hadapan hukum, dan tidak dituntut atas dasar hukum yang berlaku surut. Hak atas pekerjaan diatur dalam Pasal 27 Ayat (2) dan Pasal 28D Ayat (2)."
+    },
+    {
+      "nomor": 19,
+      "kategori": "TWK",
+      "pertanyaan": "Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan dari...",
+      "opsi": [
+        "Dewan Perwakilan Rakyat",
+        "Mahkamah Konstitusi",
+        "Mahkamah Agung",
+        "Komisi Yudisial",
+        "Jaksa Agung"
+      ],
+      "kunci_index": 2,
+      "pembahasan": "Berdasarkan Pasal 14 Ayat (1) UUD NRI Tahun 1945, Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung, sedangkan amnesti dan abolisi dengan pertimbangan DPR."
+    },
+    {
+      "nomor": 20,
+      "kategori": "TWK",
+      "pertanyaan": "Hasil pemeriksaan pengelolaan dan tanggung jawab tentang keuangan negara oleh Badan Pemeriksa Keuangan (BPK) diserahkan kepada...",
+      "opsi": [
+        "Presiden, Menteri Keuangan, dan Gubernur Bank Indonesia",
+        "DPR, DPD, dan DPRD sesuai dengan kewenangannya",
+        "Mahkamah Agung dan Mahkamah Konstitusi",
+        "Komisi Pemberantasan Korupsi dan Kejaksaan Agung",
+        "MPR dan Presiden"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Pasal 23E Ayat (2) UUD NRI Tahun 1945 menyatakan bahwa hasil pemeriksaan keuangan negara diserahkan kepada DPR, DPD, dan DPRD sesuai dengan kewenangannya."
+    },
+    {
+      "nomor": 21,
+      "kategori": "TWK",
+      "pertanyaan": "Anggaran pendidikan sekurang-kurangnya dua puluh persen dari Anggaran Pendapatan dan Belanja Negara serta dari Anggaran Pendapatan dan Belanja Daerah diamanatkan dalam UUD NRI Tahun 1945 Pasal...",
+      "opsi": [
+        "Pasal 31 Ayat (1)",
+        "Pasal 31 Ayat (4)",
+        "Pasal 32 Ayat (1)",
+        "Pasal 33 Ayat (3)",
+        "Pasal 34 Ayat (2)"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Pasal 31 Ayat (4) UUD NRI Tahun 1945 menegaskan negara memprioritaskan anggaran pendidikan sekurang-kurangnya 20% dari APBN dan APBD untuk memenuhi kebutuhan penyelenggaraan pendidikan nasional."
+    },
+    {
+      "nomor": 22,
+      "kategori": "TWK",
+      "pertanyaan": "Bumi dan air dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat. Ketentuan tersebut tercantum dalam UUD NRI Tahun 1945 Pasal...",
+      "opsi": [
+        "Pasal 33 Ayat (1)",
+        "Pasal 33 Ayat (2)",
+        "Pasal 33 Ayat (3)",
+        "Pasal 33 Ayat (4)",
+        "Pasal 34 Ayat (1)"
+      ],
+      "kunci_index": 2,
+      "pembahasan": "Pasal 33 Ayat (3) UUD NRI Tahun 1945 mengatur penguasaan negara atas bumi, air, dan kekayaan alam demi sebesar-besar kemakmuran rakyat."
+    },
+    {
+      "nomor": 23,
+      "kategori": "TWK",
+      "pertanyaan": "Syarat pengajuan usul perubahan pasal-pasal Undang-Undang Dasar menurut Pasal 37 Ayat (1) UUD NRI Tahun 1945 harus diajukan oleh sekurang-kurangnya...",
+      "opsi": [
+        "1/2 dari jumlah anggota MPR",
+        "1/3 dari jumlah anggota MPR",
+        "2/3 dari jumlah anggota MPR",
+        "3/4 dari jumlah anggota MPR",
+        "1/4 dari jumlah anggota DPR"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Pasal 37 Ayat (1) UUD NRI Tahun 1945 menyatakan usul perubahan pasal-pasal UUD dapat diagendakan dalam sidang MPR apabila diajukan oleh sekurang-kurangnya 1/3 dari jumlah anggota MPR."
+    },
+    {
+      "nomor": 24,
+      "kategori": "TWK",
+      "pertanyaan": "Lembaga negara mandiri yang berwenang mengusulkan pengangkatan hakim agung serta menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim adalah...",
+      "opsi": [
+        "Mahkamah Konstitusi",
+        "Komisi Yudisial",
+        "Dewan Pertimbangan Presiden",
+        "Ombudsman Republik Indonesia",
+        "Komisi Nasional Hak Asasi Manusia"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Pasal 24B Ayat (1) UUD NRI Tahun 1945 menetapkan Komisi Yudisial bersifat mandiri yang berwenang mengusulkan pengangkatan hakim agung dan menjaga kehormatan serta perilaku hakim."
+    },
+    {
+      "nomor": 25,
+      "kategori": "TWK",
+      "pertanyaan": "Semboyan Bhinneka Tunggal Ika yang tercantum pada pita lambang negara Garuda Pancasila dikutip dari kitab Sutasoma karangan...",
+      "opsi": [
+        "Mpu Prapanca",
+        "Mpu Tantular",
+        "Mpu Sedah",
+        "Mpu Panuluh",
+        "Mpu Gandring"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Semboyan Bhinneka Tunggal Ika berasal dari Kitab Sutasoma karya Mpu Tantular pada masa Kerajaan Majapahit."
+    },
+    {
+      "nomor": 26,
+      "kategori": "TWK",
+      "pertanyaan": "Makna filosofis dari prinsip Bhinneka Tunggal Ika dalam kehidupan berbangsa dan bernegara di Indonesia adalah...",
+      "opsi": [
+        "Menghapus perbedaan budaya daerah demi terciptanya budaya nasional tunggal",
+        "Mengakui keberagaman suku, agama, ras, dan budaya sebagai satu kesatuan bangsa yang utuh",
+        "Memberikan hak istimewa kepada kelompok mayoritas dalam pemerintahan",
+        "Menyeragamkan bahasa daerah di seluruh wilayah Nusantara",
+        "Membatasi interaksi budaya antarwilayah untuk mencegah konflik"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu jua, yakni menghargai keragaman tanpa menghilangkan identitas lokal dalam bingkai persatuan Indonesia."
+    },
+    {
+      "nomor": 27,
+      "kategori": "TWK",
+      "pertanyaan": "Dalam konsep ketahanan nasional Indonesia, aspek alamiah yang bersifat statis dan terdiri atas letak geografi, keadaan dan kekayaan alam, serta keadaan dan kemampuan penduduk disebut...",
+      "opsi": [
+        "Pancagatra",
+        "Trigatra",
+        "Astagrata",
+        "Wawasan Nusantara",
+        "Geopolitik"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Trigatra meliputi tiga aspek alamiah: geografi, kekayaan alam, dan demografi (penduduk). Sedangkan Pancagatra meliputi aspek sosial (ideologi, politik, ekonomi, sosial budaya, pertahanan keamanan)."
+    },
+    {
+      "nomor": 28,
+      "kategori": "TWK",
+      "pertanyaan": "Deklarasi Djuanda tanggal 13 Desember 1957 memiliki arti sangat penting bagi kedaulatan wilayah Indonesia karena menegaskan bahwa...",
+      "opsi": [
+        "Laut di antara pulau-pulau Indonesia merupakan laut bebas internasional",
+        "Segala perairan di sekitar, di antara, dan yang menghubungkan pulau-pulau Indonesia merupakan bagian yang wajar dari wilayah daratan NKRI",
+        "Batas laut teritorial Indonesia ditetapkan sejauh 3 mil dari garis pantai",
+        "Indonesia menyerahkan pengelolaan selat strategis kepada PBB",
+        "Pulau-pulau terluar dikelola secara otonom oleh negara tetangga"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Deklarasi Djuanda melahirkan konsep negara kepulauan (archipelagic state) yang menyatukan wilayah darat dan laut Indonesia menjadi satu kesatuan utuh."
+    },
+    {
+      "nomor": 29,
+      "kategori": "TWK",
+      "pertanyaan": "Batas wilayah laut Indonesia tempat negara memiliki hak berdaulat untuk melakukan eksplorasi dan eksploitasi sumber daya alam hingga jarak 200 mil laut dari garis pangkal disebut...",
+      "opsi": [
+        "Laut Teritorial",
+        "Zona Tambahan",
+        "Zona Ekonomi Eksklusif (ZEE)",
+        "Laut Lepas",
+        "Perairan Pedalaman"
+      ],
+      "kunci_index": 2,
+      "pembahasan": "Zona Ekonomi Eksklusif (ZEE) membentang sejauh 200 mil laut dari garis pangkal pantai, di mana Indonesia memiliki hak berdaulat atas sumber daya alam hayati maupun nonhayati."
+    },
+    {
+      "nomor": 30,
+      "kategori": "TWK",
+      "pertanyaan": "Sikap menganggap kebudayaan atau suku bangsanya sendiri jauh lebih unggul dibandingkan kebudayaan suku bangsa lain sehingga berpotensi memecah belah persatuan disebut...",
+      "opsi": [
+        "Nasionalisme",
+        "Patriotisme",
+        "Etnosentrisme",
+        "Pluralisme",
+        "Akulturasi"
+      ],
+      "kunci_index": 2,
+      "pembahasan": "Etnosentrisme adalah pandangan yang menilai kebudayaan lain berdasarkan standar budayanya sendiri dan menganggap budayanya paling tinggi."
+    },
+    {
+      "nomor": 31,
+      "kategori": "TWK",
+      "pertanyaan": "Sebagai seorang ASN yang ditempatkan di daerah dengan adat istiadat yang berbeda dari daerah asalnya, langkah paling tepat untuk menerapkan Wawasan Nusantara dalam pelayanan publik adalah...",
+      "opsi": [
+        "Meminta masyarakat setempat menyesuaikan diri dengan kebiasaan petugas",
+        "Mempelajari dan menghormati kearifan lokal tanpa mengurangi standar profesionalitas pelayanan",
+        "Hanya melayani warga yang menggunakan bahasa Indonesia secara fasih",
+        "Mengajukan mutasi segera agar kembali ke daerah asal",
+        "Menerapkan aturan adat setempat di atas peraturan perundang-undangan nasional"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "ASN berperan sebagai perekat dan pemersatu bangsa dengan menghargai budaya lokal serta tetap memberikan pelayanan yang adil, ramah, dan sesuai aturan nasional."
+    },
+    {
+      "nomor": 32,
+      "kategori": "TWK",
+      "pertanyaan": "Asas Wawasan Nusantara yang menghendaki adanya kesesuaian pembagian hasil yang adil serta keseimbangan antara kepentingan individu, kelompok, dan kepentingan nasional adalah asas...",
+      "opsi": [
+        "Kejujuran",
+        "Keadilan",
+        "Solidaritas",
+        "Kerja sama",
+        "Kesetiaan"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Asas keadilan dalam Wawasan Nusantara menekankan pembagian hasil yang proporsional serta keselarasan antara kepentingan pribadi, golongan, daerah, dan bangsa."
+    },
+    {
+      "nomor": 33,
+      "kategori": "TWK",
+      "pertanyaan": "Integrasi nasional pada hakikatnya merupakan proses penyatuan berbagai kelompok budaya dan sosial ke dalam satu kesatuan wilayah dan pembentukan identitas nasional. Faktor pendorong utama integrasi nasional Indonesia adalah...",
+      "opsi": [
+        "Ketimpangan pembangunan infrastruktur antarwilayah",
+        "Adanya rasa senasib dan seperjuangan akibat sejarah masa lalu",
+        "Melemahnya nilai-nilai budaya lokal di kalangan generasi muda",
+        "Dominasi satu kelompok budaya terhadap kelompok lainnya",
+        "Menurunnya kesadaran bela negara di wilayah perbatasan"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Rasa senasib seperjuangan, penggunaan bahasa Indonesia, serta ideologi Pancasila merupakan faktor pendorong utama terbentuknya integrasi nasional."
+    },
+    {
+      "nomor": 34,
+      "kategori": "TWK",
+      "pertanyaan": "Lambang negara Indonesia ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika. Ketentuan mengenai lambang negara ini diatur dalam UUD NRI Tahun 1945 Pasal...",
+      "opsi": [
+        "Pasal 35",
+        "Pasal 36",
+        "Pasal 36A",
+        "Pasal 36B",
+        "Pasal 36C"
+      ],
+      "kunci_index": 2,
+      "pembahasan": "Pasal 35 mengatur bendera negara, Pasal 36 mengatur bahasa negara, Pasal 36A mengatur lambang negara Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika, dan Pasal 36B mengatur lagu kebangsaan Indonesia Raya."
+    },
+    {
+      "nomor": 35,
+      "kategori": "TWK",
+      "pertanyaan": "Bentuk negara Indonesia adalah negara kesatuan yang berbentuk republik. Ketentuan mengenai bentuk negara kesatuan tersebut tidak dapat dilakukan perubahan sebagaimana ditegaskan dalam...",
+      "opsi": [
+        "Pasal 1 Ayat (1) UUD NRI Tahun 1945",
+        "Pasal 18 Ayat (1) UUD NRI Tahun 1945",
+        "Pasal 37 Ayat (5) UUD NRI Tahun 1945",
+        "Pasal 25A UUD NRI Tahun 1945",
+        "Aturan Peralihan Pasal I UUD NRI Tahun 1945"
+      ],
+      "kunci_index": 2,
+      "pembahasan": "Pasal 37 Ayat (5) UUD NRI Tahun 1945 menyatakan secara tegas: 'Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.'"
+    },
+    {
+      "nomor": 36,
+      "kategori": "TWK",
+      "pertanyaan": "Pelimpahan sebagian urusan pemerintahan yang menjadi kewenangan pemerintah pusat kepada gubernur sebagai wakil pemerintah pusat atau kepada instansi vertikal di wilayah tertentu disebut asas...",
+      "opsi": [
+        "Desentralisasi",
+        "Dekonsentrasi",
+        "Tugas pembantuan",
+        "Sentralisasi",
+        "Otonomi khusus"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Dekonsentrasi adalah pelimpahan sebagian urusan pemerintahan pusat kepada gubernur sebagai wakil pemerintah pusat atau instansi vertikal di daerah."
+    },
+    {
+      "nomor": 37,
+      "kategori": "TWK",
+      "pertanyaan": "Setiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara. Ketentuan tersebut tercantum dalam UUD NRI Tahun 1945 Pasal...",
+      "opsi": [
+        "Pasal 27 Ayat (1)",
+        "Pasal 27 Ayat (3)",
+        "Pasal 30 Ayat (1)",
+        "Pasal 30 Ayat (2)",
+        "Pasal 31 Ayat (1)"
+      ],
+      "kunci_index": 2,
+      "pembahasan": "Pasal 27 Ayat (3) mengatur hak dan kewajiban bela negara, sedangkan Pasal 30 Ayat (1) mengatur hak dan kewajiban ikut serta dalam usaha pertahanan dan keamanan negara."
+    },
+    {
+      "nomor": 38,
+      "kategori": "TWK",
+      "pertanyaan": "Dalam sistem pertahanan dan keamanan rakyat semesta (Sishankamrata) yang diatur dalam Pasal 30 Ayat (2) UUD NRI Tahun 1945, kekuatan utama pertahanan dan keamanan negara adalah...",
+      "opsi": [
+        "Rakyat terlatih dan satuan perlindungan masyarakat",
+        "Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia",
+        "Aparatur Sipil Negara dan Badan Intelijen Negara",
+        "Komponen cadangan dan komponen pendukung",
+        "Kementerian Pertahanan dan Pemerintah Daerah"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Pasal 30 Ayat (2) UUD NRI Tahun 1945 menegaskan usaha pertahanan dan keamanan negara dilaksanakan melalui Sishankamrata oleh TNI dan Polri sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung."
+    },
+    {
+      "nomor": 39,
+      "kategori": "TWK",
+      "pertanyaan": "Penyebaran berita bohong (hoaks) dan ujaran kebencian di media sosial yang bertujuan memecah belah persatuan bangsa merupakan bentuk ancaman di bidang...",
+      "opsi": [
+        "Militer tradisional",
+        "Nonmiliter berdimensi ideologi dan sosial budaya",
+        "Agresi wilayah perbatasan",
+        "Spionase pertahanan udara",
+        "Sabotase instalasi militer"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Disinformasi dan polarisasi sosial di ruang digital termasuk ancaman nonmiliter yang menyerang ketahanan ideologi dan sosial budaya bangsa."
+    },
+    {
+      "nomor": 40,
+      "kategori": "TWK",
+      "pertanyaan": "Wujud nyata upaya bela negara yang paling relevan bagi seorang Aparatur Sipil Negara (ASN) di lingkungan kerjanya adalah...",
+      "opsi": [
+        "Mengikuti latihan militer wajib di wilayah perbatasan setiap bulan",
+        "Bekerja secara profesional, akuntabel, bebas korupsi, dan memberikan pelayanan terbaik kepada masyarakat",
+        "Membatasi informasi publik agar tidak dikritik oleh warga",
+        "Mengutamakan kepentingan instansi di atas aturan perundang-undangan",
+        "Menolak penggunaan teknologi digital demi menjaga kerahasiaan data"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Menurut UU Nomor 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara, bela negara dapat diwujudkan melalui pengabdian sesuai profesi secara profesional dan berintegritas."
+    },
+    {
+      "nomor": 41,
+      "kategori": "TWK",
+      "pertanyaan": "Salah satu ciri utama sistem pemerintahan presidensial yang dianut Indonesia berdasarkan UUD NRI Tahun 1945 adalah...",
+      "opsi": [
+        "Presiden dapat membubarkan DPR apabila rancangan undang-undang ditolak",
+        "Menteri-menteri diangkat, diberhentikan, dan bertanggung jawab langsung kepada Presiden",
+        "Kepala negara dijabat oleh Presiden sedangkan kepala pemerintahan dijabat Perdana Menteri",
+        "Masa jabatan Presiden bergantung pada mosi tidak percaya parlemen",
+        "Presiden dipilih langsung oleh anggota MPR dalam sidang umum"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Dalam sistem presidensial Indonesia (Pasal 17 UUD NRI Tahun 1945), menteri adalah pembantu Presiden yang diangkat dan diberhentikan oleh Presiden serta bertanggung jawab kepada Presiden."
+    },
+    {
+      "nomor": 42,
+      "kategori": "TWK",
+      "pertanyaan": "Urusan pemerintahan absolut yang sepenuhnya menjadi kewenangan pemerintah pusat menurut Undang-Undang Pemerintahan Daerah mencakup enam bidang berikut, kecuali...",
+      "opsi": [
+        "Politik luar negeri",
+        "Pertahanan dan keamanan",
+        "Yustisi dan agama",
+        "Moneter dan fiskal nasional",
+        "Pendidikan dasar dan kesehatan masyarakat"
+      ],
+      "kunci_index": 4,
+      "pembahasan": "Enam urusan pemerintahan absolut pusat adalah politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama. Pendidikan dan kesehatan merupakan urusan pemerintahan konkuren wajib."
+    },
+    {
+      "nomor": 43,
+      "kategori": "TWK",
+      "pertanyaan": "Berdirinya organisasi Budi Utomo pada tanggal 20 Mei 1908 diperingati sebagai Hari Kebangkitan Nasional karena...",
+      "opsi": [
+        "Merupakan organisasi pertama yang melakukan perlawanan bersenjata melawan Belanda",
+        "Menandai awal pergerakan nasional yang terorganisasi secara modern untuk memajukan bangsa",
+        "Berhasil memproklamasikan kemerdekaan Indonesia secara de facto",
+        "Didirikan oleh seluruh perwakilan pemuda dari Sabang sampai Merauke",
+        "Menjadi partai politik pertama yang masuk ke dalam parlemen Belanda"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Budi Utomo menjadi pelopor kebangkitan kesadaran nasional melalui organisasi modern yang terstruktur dengan fokus pendidikan dan kebudayaan."
+    },
+    {
+      "nomor": 44,
+      "kategori": "TWK",
+      "pertanyaan": "Ikrar Sumpah Pemuda pada tanggal 28 Oktober 1928 menegaskan tiga pilar persatuan bangsa Indonesia, yaitu satu tanah air, satu bangsa, dan...",
+      "opsi": [
+        "Satu kebudayaan daerah",
+        "Menjunjung bahasa persatuan, bahasa Indonesia",
+        "Satu partai politik nasional",
+        "Satu agama resmi negara",
+        "Satu sistem ekonomi kerakyatan"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Butir ketiga Sumpah Pemuda berbunyi: 'Kami putra dan putri Indonesia menjunjung bahasa persatuan, bahasa Indonesia.'"
+    },
+    {
+      "nomor": 45,
+      "kategori": "TWK",
+      "pertanyaan": "Nasionalisme Indonesia berlandaskan pada Pancasila yang menolak sikap chauvinisme. Pengertian chauvinisme adalah...",
+      "opsi": [
+        "Rasa cinta tanah air yang terbuka terhadap kerja sama internasional",
+        "Fanatisme kebangsaan yang berlebihan sehingga memandang rendah bangsa lain",
+        "Kesediaan berkorban demi mempertahankan kemerdekaan negara",
+        "Semangat menggunakan produk dalam negeri untuk memperkuat ekonomi",
+        "Penghormatan terhadap hak asasi setiap warga negara"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Chauvinisme adalah rasa cinta tanah air yang sempit dan berlebihan sehingga merendahkan atau memusuhi bangsa lain."
+    },
+    {
+      "nomor": 46,
+      "kategori": "TWK",
+      "pertanyaan": "Integritas seorang aparatur negara tercermin dari keselarasan antara...",
+      "opsi": [
+        "Tingkat pendidikan dan besaran tunjangan kinerja",
+        "Hati, pikiran, perkataan, dan perbuatan yang jujur serta berpegang teguh pada prinsip moral",
+        "Lama masa kerja dan jaringan relasi di lingkungan birokrasi",
+        "Kecepatan menyelesaikan pekerjaan meskipun melanggar prosedur",
+        "Kepatuhan mutlak pada perintah atasan tanpa mempertimbangkan aturan hukum"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Integritas adalah konsistensi dan keteguhan yang tak tergoyahkan dalam menjunjung tinggi nilai-nilai luhur, kejujuran, serta kesesuaian antara ucapan dan tindakan."
+    },
+    {
+      "nomor": 47,
+      "kategori": "TWK",
+      "pertanyaan": "Dalam tindak pidana korupsi, pemberian hadiah atau janji kepada penyelenggara negara dengan maksud supaya berbuat atau tidak berbuat sesuatu dalam jabatannya yang bertentangan dengan kewajibannya disebut...",
+      "opsi": [
+        "Gratifikasi pasif",
+        "Suap-menyuap",
+        "Penggelapan pajak",
+        "Konflik kepentingan",
+        "Maladministrasi"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Suap terjadi ketika ada kesepakatan transaksional antara pemberi dan penerima untuk memengaruhi keputusan atau kewajiban jabatan penyelenggara negara."
+    },
+    {
+      "nomor": 48,
+      "kategori": "TWK",
+      "pertanyaan": "Apabila seorang ASN menerima gratifikasi yang berhubungan dengan jabatannya dan berlawanan dengan kewajiban atau tugasnya, batas waktu maksimal untuk melaporkannya kepada KPK agar terbebas dari ancaman pidana gratifikasi adalah...",
+      "opsi": [
+        "7 hari kerja sejak tanggal penerimaan",
+        "14 hari kerja sejak tanggal penerimaan",
+        "30 hari kerja sejak tanggal penerimaan",
+        "60 hari kerja sejak tanggal penerimaan",
+        "90 hari kerja sejak tanggal penerimaan"
+      ],
+      "kunci_index": 2,
+      "pembahasan": "Berdasarkan Pasal 12C Ayat (2) UU Nomor 20 Tahun 2001, penerima gratifikasi wajib melaporkannya kepada KPK paling lambat 30 hari kerja terhitung sejak tanggal gratifikasi diterima."
+    },
+    {
+      "nomor": 49,
+      "kategori": "TWK",
+      "pertanyaan": "Nilai dasar ASN 'BerAKHLAK' yang menuntut setiap pegawai untuk terus berinovasi dan antusias dalam menggerakkan serta menghadapi perubahan adalah...",
+      "opsi": [
+        "Akuntabel",
+        "Kompeten",
+        "Harmonis",
+        "Loyal",
+        "Adaptif"
+      ],
+      "kunci_index": 4,
+      "pembahasan": "BerAKHLAK terdiri atas Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif (terus berinovasi dan antusias menghadapi perubahan), dan Kolaboratif."
+    },
+    {
+      "nomor": 50,
+      "kategori": "TWK",
+      "pertanyaan": "Penggunaan bahasa Indonesia wajib diterapkan dalam dokumen resmi negara, pidato kenegaraan, dan pelayanan administrasi pemerintahan karena kedudukan bahasa Indonesia sebagai...",
+      "opsi": [
+        "Bahasa pergaulan internasional di kawasan Asia Tenggara",
+        "Bahasa negara sebagaimana diatur dalam Pasal 36 UUD NRI Tahun 1945",
+        "Satu-satunya bahasa yang boleh digunakan di lingkungan keluarga",
+        "Pengganti seluruh bahasa daerah di Nusantara",
+        "Bahasa pengantar utama dalam diplomasi PBB"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Pasal 36 UUD NRI Tahun 1945 menetapkan bahasa negara ialah bahasa Indonesia, yang wajib digunakan dalam penyelenggaraan administrasi pemerintahan dan dokumen resmi negara."
     }
   ]
 }
-
