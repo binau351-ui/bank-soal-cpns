@@ -1,0 +1,11 @@
+[
+  {
+    "id": "paket_1",
+    "judul": "Tryout SKD CPNS 2026 - Paket 1",
+    "deskripsi": "Simulasi lengkap TWK, TIU, dan TKP sesuai kisi-kisi terbaru.",
+    "durasi_menit": 100,
+    "jumlah_soal": 3,
+    "file": "paket_1.json"
+  }
+]
+

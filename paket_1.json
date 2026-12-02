@@ -1,0 +1,50 @@
+{
+  "id": "paket_1",
+  "judul": "Tryout SKD CPNS 2026 - Paket 1",
+  "durasi_menit": 100,
+  "soal": [
+    {
+      "nomor": 1,
+      "kategori": "TWK",
+      "pertanyaan": "Pengamalan Pancasila sila ke-4 dalam kehidupan bernegara diwujudkan melalui mekanisme pengambilan keputusan bersama yang mengutamakan...",
+      "opsi": [
+        "Suara terbanyak secara mutlak dalam setiap sidang",
+        "Musyawarah untuk mencapai mufakat dengan semangat kekeluargaan",
+        "Keputusan pimpinan tertinggi lembaga negara",
+        "Kesepakatan kelompok mayoritas di parlemen",
+        "Pemungutan suara tertutup tanpa perdebatan"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Sila ke-4 Pancasila menekankan hikmat kebijaksanaan dalam permusyawaratan/perwakilan, sehingga musyawarah untuk mufakat menjadi prioritas utama sebelum pemungutan suara."
+    },
+    {
+      "nomor": 2,
+      "kategori": "TIU",
+      "pertanyaan": "Jika semua ASN wajib menjunjung tinggi integritas, dan sebagian pegawai di instansi X adalah ASN, maka simpulan yang paling tepat adalah...",
+      "opsi": [
+        "Semua pegawai di instansi X adalah ASN",
+        "Sebagian pegawai di instansi X tidak memiliki integritas",
+        "Sebagian pegawai di instansi X wajib menjunjung tinggi integritas",
+        "Semua yang menjunjung integritas adalah pegawai instansi X",
+        "Tidak dapat ditarik simpulan"
+      ],
+      "kunci_index": 2,
+      "pembahasan": "Premis umum: Semua ASN -> wajib berintegritas. Premis khusus: Sebagian pegawai instansi X -> ASN. Simpulan sah: Sebagian pegawai instansi X wajib menjunjung tinggi integritas."
+    },
+    {
+      "nomor": 3,
+      "kategori": "TKP",
+      "pertanyaan": "Saat sedang melayani antrean masyarakat di loket pelayanan, sistem komputer tiba-tiba mengalami gangguan jaringan sehingga proses terhambat dan warga mulai mengeluh. Sikap Anda adalah...",
+      "opsi": [
+        "Menutup loket sementara dan meminta warga pulang hingga besok",
+        "Tetap diam di kursi menunggu tim IT datang memperbaiki jaringan",
+        "Menjelaskan situasi dengan sopan, meminta maaf atas ketidaknyamanan, dan mencatat data warga secara manual agar segera diproses saat sistem pulih",
+        "Meminta warga untuk tidak marah karena gangguan berasal dari pusat",
+        "Mengalihkan seluruh antrean ke rekan kerja di loket sebelah"
+      ],
+      "bobot": [1, 2, 5, 3, 4],
+      "pembahasan": "Aspek Pelayanan Publik menuntut respons cepat, komunikasi empatik, serta solusi alternatif agar hak layanan masyarakat tetap terpenuhi meski terjadi kendala teknis."
+    }
+  ]
+}
+
