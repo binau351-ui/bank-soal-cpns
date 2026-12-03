@@ -1,0 +1,50 @@
+{
+  "id": "paket_tkp_1",
+  "judul": "Tryout TKP CPNS 2026 - Paket 1",
+  "durasi_menit": 5,
+  "soal": [
+    {
+      "nomor": 1,
+      "kategori": "TKP",
+      "pertanyaan": "Saat sedang melayani antrean masyarakat di loket pelayanan, sistem aplikasi pusat tiba-tiba mengalami gangguan jaringan sehingga proses penginputan terhambat dan beberapa warga mulai mengeluh. Sikap yang paling tepat Anda lakukan adalah...",
+      "opsi": [
+        "Menutup loket sementara dan meminta seluruh warga pulang hingga besok pagi",
+        "Tetap duduk diam di kursi menunggu tim IT selesai memperbaiki gangguan jaringan",
+        "Menjelaskan kondisi gangguan dengan sopan, meminta maaf atas ketidaknyamanan, dan mencatat berkas warga secara manual agar segera diproses saat sistem pulih",
+        "Meminta warga untuk tidak marah karena gangguan jaringan berasal dari server pusat",
+        "Mengalihkan seluruh antrean warga ke rekan kerja yang bertugas di loket sebelah"
+      ],
+      "bobot": [1, 2, 5, 3, 4],
+      "pembahasan": "Aspek Pelayanan Publik menuntut respons cepat, komunikasi empatik, serta solusi alternatif agar hak layanan masyarakat tetap terpenuhi meskipun terjadi kendala teknis."
+    },
+    {
+      "nomor": 2,
+      "kategori": "TKP",
+      "pertanyaan": "Instansi tempat Anda bekerja baru saja menerapkan sistem persuratan elektronik berbasis aplikasi baru. Beberapa rekan kerja senior tampak kesulitan mengoperasikannya sehingga menghambat alur kerja tim. Tindakan Anda adalah...",
+      "opsi": [
+        "Fokus menyelesaikan pekerjaan sendiri karena setiap pegawai bertanggung jawab atas tugasnya masing-masing",
+        "Melaporkan kepada atasan bahwa rekan senior menghambat kinerja divisi",
+        "Meluangkan waktu di sela jam kerja untuk membimbing rekan senior secara sabar serta membuatkan panduan singkat langkah penggunaannya",
+        "Mengambil alih seluruh pekerjaan rekan senior tersebut agar cepat selesai",
+        "Menyarankan rekan senior untuk meminta staf magang mengerjakan seluruh surat elektroniknya"
+      ],
+      "bobot": [2, 1, 5, 4, 3],
+      "pembahasan": "Aspek Jejaring Kerja dan Teknologi Informasi dan Komunikasi menilai kemampuan berkolaborasi, berbagi pengetahuan, dan membantu rekan kerja beradaptasi terhadap transformasi digital."
+    },
+    {
+      "nomor": 3,
+      "kategori": "TKP",
+      "pertanyaan": "Di grup percakapan internal pegawai, seorang rekan membagikan tautan artikel yang berisi informasi provokatif mengenai kebijakan pemerintah tanpa disertai sumber resmi yang jelas. Sikap Anda sebagai ASN adalah...",
+      "opsi": [
+        "Ikut meneruskan artikel tersebut ke grup lain agar banyak yang mengetahui",
+        "Menanggapi dengan komentar emosional di dalam grup agar rekan tersebut sadar",
+        "Mengabaikan pesan tersebut dan keluar dari grup percakapan",
+        "Memeriksa kebenaran informasi melalui kanal resmi pemerintah, lalu mengingatkan rekan secara santun untuk memverifikasi fakta sebelum membagikan informasi",
+        "Menyimpan tangkapan layar pesan tersebut tanpa memberikan klarifikasi apa pun"
+      ],
+      "bobot": [1, 2, 3, 5, 4],
+      "pembahasan": "Aspek Profesionalisme dan Anti-Radikalisme menuntut ASN bijak bermedia sosial, melakukan verifikasi fakta dari sumber kredibel, serta menjaga kondusivitas lingkungan kerja."
+    }
+  ]
+}
+

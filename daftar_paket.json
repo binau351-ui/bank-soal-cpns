@@ -1,11 +1,48 @@
 [
   {
     "id": "paket_1",
+    "kategori": "TWK",
     "judul": "Tryout TWK CPNS 2026 - Paket 1",
-    "deskripsi": "50 soal latihan Tes Wawasan Kebangsaan (TWK) sesuai kisi-kisi CPNS terbaru.",
+    "deskripsi": "50 soal Tes Wawasan Kebangsaan (Pancasila, UUD 1945, Bhinneka Tunggal Ika, NKRI).",
     "durasi_menit": 45,
     "jumlah_soal": 50,
     "file": "paket_1.json"
+  },
+  {
+    "id": "paket_tiu_1",
+    "kategori": "TIU",
+    "judul": "Tryout TIU CPNS 2026 - Paket 1",
+    "deskripsi": "Latihan Tes Intelegensi Umum (Kemampuan Verbal, Numerik, dan Penalaran Logis).",
+    "durasi_menit": 5,
+    "jumlah_soal": 3,
+    "file": "paket_tiu_1.json"
+  },
+  {
+    "id": "paket_tkp_1",
+    "kategori": "TKP",
+    "judul": "Tryout TKP CPNS 2026 - Paket 1",
+    "deskripsi": "Latihan Tes Karakteristik Pribadi dengan sistem penilaian bobot poin 1 sampai 5.",
+    "durasi_menit": 5,
+    "jumlah_soal": 3,
+    "file": "paket_tkp_1.json"
+  },
+  {
+    "id": "paket_skd_1",
+    "kategori": "SKD",
+    "judul": "Tryout SKD CPNS 2026 - Paket 1",
+    "deskripsi": "Paket terpadu Seleksi Kompetensi Dasar mencakup subtes TWK, TIU, dan TKP.",
+    "durasi_menit": 15,
+    "jumlah_soal": 9,
+    "file": "paket_skd_1.json"
+  },
+  {
+    "id": "paket_skb_1",
+    "kategori": "SKB",
+    "judul": "Tryout SKB CPNS 2026 - Paket 1",
+    "deskripsi": "Latihan Seleksi Kompetensi Bidang terkait Manajemen ASN, Pelayanan Publik, dan SPBE.",
+    "durasi_menit": 5,
+    "jumlah_soal": 3,
+    "file": "paket_skb_1.json"
   }
 ]
 

@@ -1,0 +1,50 @@
+{
+  "id": "paket_tiu_1",
+  "judul": "Tryout TIU CPNS 2026 - Paket 1",
+  "durasi_menit": 5,
+  "soal": [
+    {
+      "nomor": 1,
+      "kategori": "TIU",
+      "pertanyaan": "Jika semua peserta seleksi CPNS wajib mengikuti ujian SKD, dan sebagian lulusan perguruan tinggi X mendaftar sebagai peserta seleksi CPNS, maka simpulan yang paling tepat adalah...",
+      "opsi": [
+        "Semua lulusan perguruan tinggi X wajib mengikuti ujian SKD",
+        "Sebagian lulusan perguruan tinggi X wajib mengikuti ujian SKD",
+        "Semua peserta ujian SKD berasal dari perguruan tinggi X",
+        "Sebagian peserta seleksi CPNS tidak mengikuti ujian SKD",
+        "Tidak ada lulusan perguruan tinggi X yang mengikuti ujian SKD"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Premis umum: Semua peserta CPNS -> wajib ikut SKD. Premis khusus: Sebagian lulusan perguruan tinggi X -> peserta CPNS. Simpulan sah (silogisme): Sebagian lulusan perguruan tinggi X wajib mengikuti ujian SKD."
+    },
+    {
+      "nomor": 2,
+      "kategori": "TIU",
+      "pertanyaan": "Perhatikan pola barisan bilangan berikut: 4, 7, 13, 25, 49, ... Bilangan yang tepat untuk melanjutkan barisan tersebut adalah...",
+      "opsi": [
+        "73",
+        "85",
+        "97",
+        "98",
+        "101"
+      ],
+      "kunci_index": 2,
+      "pembahasan": "Selisih antarbilangan berturut-turut dikalikan 2: +3 (4 ke 7), +6 (7 ke 13), +12 (13 ke 25), +24 (25 ke 49). Maka selisih berikutnya adalah +48, sehingga 49 + 48 = 97."
+    },
+    {
+      "nomor": 3,
+      "kategori": "TIU",
+      "pertanyaan": "Sebuah pekerjaan pengarsipan dokumen dapat diselesaikan oleh 6 orang staf dalam waktu 12 hari. Apabila pimpinan instansi ingin pekerjaan tersebut selesai dalam waktu 8 hari, banyak tambahan staf dengan kemampuan kerja yang sama yang diperlukan adalah...",
+      "opsi": [
+        "2 orang",
+        "3 orang",
+        "4 orang",
+        "6 orang",
+        "9 orang"
+      ],
+      "kunci_index": 1,
+      "pembahasan": "Perbandingan berbalik nilai: 6 orang × 12 hari = N orang × 8 hari -> N = 72 / 8 = 9 orang. Karena sudah ada 6 orang staf, tambahan staf yang diperlukan adalah 9 - 6 = 3 orang."
+    }
+  ]
+}
+
